@@ -10,9 +10,6 @@ input.onButtonPressed(Button.A, function () {
 input.onGesture(Gesture.TiltLeft, function () {
     media.sendCode(media.keys(media._MediaKey.previous))
 })
-input.onButtonPressed(Button.AB, function () {
-	
-})
 input.onButtonPressed(Button.B, function () {
     media.sendCode(media.keys(media._MediaKey.vol_down))
 })
