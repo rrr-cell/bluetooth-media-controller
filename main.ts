@@ -11,13 +11,16 @@ input.onGesture(Gesture.TiltLeft, function () {
     media.sendCode(media.keys(media._MediaKey.previous))
 })
 input.onButtonPressed(Button.AB, function () {
-    media.sendCode(media.keys(media._MediaKey.playPause))
+	
 })
 input.onButtonPressed(Button.B, function () {
     media.sendCode(media.keys(media._MediaKey.vol_down))
 })
 input.onGesture(Gesture.TiltRight, function () {
     media.sendCode(media.keys(media._MediaKey.next))
+})
+input.onLogoEvent(TouchButtonEvent.Pressed, function () {
+    media.sendCode(media.keys(media._MediaKey.playPause))
 })
 basic.forever(function () {
     media.startMediaService()
